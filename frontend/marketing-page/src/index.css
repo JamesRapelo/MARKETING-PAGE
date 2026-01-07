@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+	--brand-blue: #395998;
+}
+
+.site-header {
+	background: var(--brand-blue);
+	color: #ffffff;
+	padding: 1rem;
+}
+
+.logo {
+	height: 100px;
+	width: auto;
+	display: block;
+}
+
+.logo-wrap {
+	display: flex;
+	align-items: left;
+}
+
