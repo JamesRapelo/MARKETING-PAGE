@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 
 const Header = () => {
   return (
-    <header className="bg-[#395998] text-white py-4">
+    <header className="bg-[#003266] text-white py-4">
       <div className="container mx-auto flex items-center justify-between px-6">
         <Link to="/" className="no-underline">
           <div className="flex items-start">

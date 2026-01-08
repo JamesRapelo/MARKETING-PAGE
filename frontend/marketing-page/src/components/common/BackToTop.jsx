@@ -30,7 +30,7 @@ const BackToTop = () => {
       {isVisible && (
         <button
           onClick={scrollToTop}
-          className="fixed bottom-8 right-8 bg-[#395998] text-white border-none px-3 py-3 rounded-full w-12 h-12 flex items-center justify-center text-xl z-1000 transition-opacity cursor-pointer"
+          className="fixed bottom-8 right-8 bg-[#003266] text-white border-none px-3 py-3 rounded-full w-12 h-12 flex items-center justify-center text-xl z-1000 transition-opacity cursor-pointer"
           aria-label="Back to top"
         >
           ↑

@@ -8,11 +8,12 @@ const DashboardPage = () => {
   return (
     <>
       <div className='ad1'>
-        <p className='flex justify-center items-center py-4'>
-          <a href="https://www.facebook.com/CaelumFinancial" target="_blank" rel="noopener noreferrer" className='text-[#395998] underline'>
-            https://www.facebook.com/CaelumFinancial
+        <div className='flex flex-col justify-center items-center py-4'>
+          <p>Congrats to AL Luis on joing the MDRT 2026</p>
+          <a href="https://web.facebook.com/share/p/1AT4Hzz5SW/" target="_blank" rel="noopener noreferrer" className='text-[#003266] underline'>
+            https://web.facebook.com/share/p/1AT4Hzz5SW/
           </a>
-        </p>
+        </div>
       </div>
 
       <div className='carousel'>
@@ -20,7 +21,7 @@ const DashboardPage = () => {
       </div>
 
       <div className='featured'>
-        <p className='flex justify-center pt-12 text-3xl text-[#395998]'>Featured</p>
+        <p className='flex justify-center pt-12 text-3xl text-[#003266]'>Featured</p>
 
         <div className='pic1 flex justify-center pt-12 gap-8'>
           <div className='relative overflow-hidden'>
@@ -54,7 +55,7 @@ const DashboardPage = () => {
       </div>
 
       {/* ad2 hero: place the provided image and text block below ad2 */}
-      <div className='ad2-hero bg-[#395998] text-white p-4 mt-4'>
+      <div className='ad2-hero bg-[#003266] text-white p-4 mt-4'>
         <p className='flex justify-center pb-8 text-3xl'>Benefits</p>
         <div className='max-w-275 mx-auto flex items-center gap-20 pb-8'>
           <div className='flex-none w-65 flex justify-center'>

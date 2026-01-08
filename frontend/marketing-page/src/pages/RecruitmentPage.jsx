@@ -1,7 +1,7 @@
 import React, { useState } from 'react'
 
 const RecruitmentPage = () => {
-  const [active, setActive] = useState(0)
+  const [active, setActive] = useState(null)
 
   const faqs = [
     { q: 'Lorem ipsum dolor sit amet?', a: 'Lorem ipsum dolor sit amet. Et eaque aperiam ut nobis quo aut maiores eveniet qui soluta maiores cum rerum est. Rerum saepe hic atque molestias cum.' },
@@ -19,7 +19,7 @@ const RecruitmentPage = () => {
     <div className='relative h-[70vh] w-full'>
       <div className='absolute inset-0 bg-cover' style={{backgroundImage: "url('/apply.jpg')"}} />
       <div className='relative flex justify-center h-full'>
-        <p className='text-3xl text-[#395998] mt-5'>RECRUIT EXPERTS THAT CARES</p>
+        <p className='text-3xl text-[#003266] mt-5'>RECRUIT EXPERTS THAT CARES</p>
       </div>
     </div>
 
