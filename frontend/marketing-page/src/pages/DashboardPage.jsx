@@ -7,8 +7,8 @@ const DashboardPage = () => {
 
   return (
     <>
-      <div className='ad1'>
-        <div className='flex flex-col justify-center items-center py-4'>
+      <div className='ad1 bg-linear-to-r from-[#003266] to-[#FAFAFA] to-[#F4B43C] to-[#FBD045] text-white'>
+        <div className='flex flex-col justify-center items-center'>
           <p>Congrats to AL Luis on joing the MDRT 2026</p>
           <a href="https://web.facebook.com/share/p/1AT4Hzz5SW/" target="_blank" rel="noopener noreferrer" className='text-[#003266] underline'>
             https://web.facebook.com/share/p/1AT4Hzz5SW/
@@ -24,25 +24,25 @@ const DashboardPage = () => {
         <p className='flex justify-center pt-12 text-3xl text-[#003266]'>Featured</p>
 
         <div className='pic1 flex justify-center pt-12 gap-8'>
-          <div className='relative overflow-hidden'>
+          <div className='relative overflow-hidden rounded-md'>
             <img src="/apply.jpg" alt="Products" className='block' />
             <button
               onClick={() => window.location.href = '/products'}
               onMouseEnter={() => setHover({...hover, products: true})}
               onMouseLeave={() => setHover({...hover, products: false})}
-              className={`absolute left-1/2 top-[90%] transform -translate-x-1/2 -translate-y-1/2 border-none px-4 py-2 rounded-md cursor-pointer ${hover.products ? 'bg-[#395998] text-white' : 'bg-white/95 text-[#111]'}`}
+              className={`absolute left-1/2 top-[90%] transform -translate-x-1/2 -translate-y-1/2 border-none px-4 py-2 rounded-full cursor-pointer ${hover.products ? 'bg-[#395998] text-white' : 'bg-white/95 text-[#111]'}`}
             >
               Products
             </button>
           </div>
 
-          <div className='relative overflow-hidden'>
+          <div className='relative overflow-hidden rounded-md'>
             <img src="/apply.jpg" alt="Services" className='block' />
             <button
               onClick={() => window.location.href = '/service'}
               onMouseEnter={() => setHover({...hover, service: true})}
               onMouseLeave={() => setHover({...hover, service: false})}
-              className={`absolute left-1/2 top-[90%] transform -translate-x-1/2 -translate-y-1/2 border-none px-4 py-2 rounded-md cursor-pointer ${hover.service ? 'bg-[#395998] text-white' : 'bg-white/95 text-[#111]'}`}
+              className={`absolute left-1/2 top-[90%] transform -translate-x-1/2 -translate-y-1/2 border-none px-4 py-2 rounded-full cursor-pointer ${hover.service ? 'bg-[#395998] text-white' : 'bg-white/95 text-[#111]'}`}
             >
               Services
             </button>
@@ -64,23 +64,23 @@ const DashboardPage = () => {
 
           <div className='flex-1'>
             <div className='flex flex-col gap-8'>
-              <div className='flex items-center gap-4'>
-                <div className='w-6 h-6 rounded-full bg-[#0b2c3a]' />
+              <div className='flex items-center gap-4 pb-4 border-b-2 border-yellow-400'>
+                <svg className='w-6 h-6 flex shrink-0' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M5 13l4 4L19 7' /></svg>
                 <p className='m-0'>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
               </div>
 
-              <div className='flex items-center gap-4'>
-                <div className='w-6 h-6 rounded-full bg-[#0b2c3a]' />
+              <div className='flex items-center gap-4 pb-4 border-b-2 border-yellow-400'>
+                <svg className='w-6 h-6 flex shrink-0' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M5 13l4 4L19 7' /></svg>
                 <p className='m-0'>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
               </div>
 
-              <div className='flex items-center gap-4'>
-                <div className='w-6 h-6 rounded-full bg-[#0b2c3a]' />
+              <div className='flex items-center gap-4 pb-4 border-b-2 border-yellow-400'>
+                <svg className='w-6 h-6 flex shrink-0' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M5 13l4 4L19 7' /></svg>
                 <p className='m-0'>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
               </div>
 
-              <div className='flex items-center gap-4'>
-                <div className='w-6 h-6 rounded-full bg-[#0b2c3a]' />
+              <div className='flex items-center gap-4 pb-4 border-b-2 border-yellow-400'>
+                <svg className='w-6 h-6 flex shrink-0' fill='none' stroke='currentColor' viewBox='0 0 24 24'><path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M5 13l4 4L19 7' /></svg>
                 <p className='m-0'>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
               </div>
             </div>

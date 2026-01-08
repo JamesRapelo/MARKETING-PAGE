@@ -23,7 +23,7 @@ const RecruitmentPage = () => {
       </div>
     </div>
 
-    <div className='MP flex flex-col items-center'>
+    <div className='MP flex flex-col items-center pt-10 pb-12'>
       <div className='mppic w-full max-w-275 h-full flex items-center gap-100 p-6 md:p-8'>
         <div className='shrink-0 flex flex-col items-center'>
           <img src="/ad2-hero.png" alt="Rafael B. Arceo" className='w-24 h-24 md:w-28 md:h-28 object-cover rounded-full border-4 border-white shadow-sm' />
@@ -39,7 +39,7 @@ const RecruitmentPage = () => {
       </div>
     </div>
 
-    <div className='core_values w-full bg-gradient-to-r from-[#294b80] via-[#325b97] to-[#2f5aa2] text-white py-12'>
+    <div className='core_values w-full bg-linear-to-r from-[#294b80] via-[#325b97] to-[#2f5aa2] text-white py-12'>
       <div className='max-w-6xl mx-auto px-6'>
         <h2 className='text-3xl font-bold text-center mb-8 text-[#f4b43c]'>Core Values</h2>
 
@@ -79,7 +79,7 @@ const RecruitmentPage = () => {
 
     <div className='faq w-full py-12'>
       <div className='max-w-6xl mx-auto px-6'>
-        <h2 className='text-2xl md:text-3xl font-bold text-center mb-8'>Frequently Asked Questions</h2>
+        <h2 className='text-2xl md:text-3xl font-bold text-center mb-8 text-[#003266]'>Frequently Asked Questions</h2>
 
         <div className='grid grid-cols-1 md:grid-cols-2 gap-6'>
           {/* Left column (first 4) */}
@@ -96,9 +96,9 @@ const RecruitmentPage = () => {
                     className={`w-full text-left p-4 rounded-md flex items-start gap-4 border ${isActive ? 'border-[#003266] bg-white/5' : 'border-gray-300 bg-white/0'}`}>
                     <div className='flex-1'>
                       <div className='flex items-center justify-between'>
-                        <div className='font-medium text-sm text-[#1f2937]'>{item.q}</div>
+                        <div className='font-medium text-sm text-[#003266]'>{item.q}</div>
                       </div>
-                      {isActive && <p className='mt-3 text-sm text-gray-700'>{item.a}</p>}
+                      {isActive && <p className='mt-3 text-sm text-[#003266]'>{item.a}</p>}
                     </div>
                     <div className='w-7 h-7 flex items-center justify-center rounded-full border text-sm'>{isActive ? '−' : '+'}</div>
                   </button>
@@ -121,9 +121,9 @@ const RecruitmentPage = () => {
                     className={`w-full text-left p-4 rounded-md flex items-center justify-between gap-4 border ${isActive ? 'border-[#003266] bg-white/5' : 'border-gray-300 bg-white/0'}`}>
                     <div className='flex-1'>
                       <div className='flex items-center justify-between'>
-                        <div className='font-medium text-sm text-[#1f2937]'>{item.q}</div>
+                        <div className='font-medium text-sm text-[#003266]'>{item.q}</div>
                       </div>
-                      {isActive && <p className='mt-3 text-sm text-gray-700'>{item.a}</p>}
+                      {isActive && <p className='mt-3 text-sm text-[#003266]'>{item.a}</p>}
                     </div>
                     <div className='w-7 h-7 flex items-center justify-center rounded-full border text-sm'>{isActive ? '−' : '+'}</div>
                   </button>
@@ -138,7 +138,7 @@ const RecruitmentPage = () => {
     <div className='join w-full py-12 bg-white'>
       <div className='max-w-6xl mx-auto px-4'>
         <div className='text-center mb-6'>
-          <div className='text-xs uppercase tracking-wider text-gray-600'>Come join us as</div>
+          <div className='text-2xl uppercase tracking-wider text-[#003266]'>Come join us as</div>
         </div>
 
         <div className='grid grid-cols-1 sm:grid-cols-3 gap-4'>
